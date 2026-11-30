@@ -42527,6 +42527,17 @@
   },
   {
     "ano": 2026,
+    "nome": "JOSE AUGUSTO ANDRADE FILHO",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-03-12",
+    "fim": "2026-03-13",
+    "destino": "Salvador/BA",
+    "valor_diaria": 665.68,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
     "nome": "JOSE OSMAN DOS SANTOS",
     "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
     "inicio": "2026-04-09",
@@ -46410,6 +46421,17 @@
   },
   {
     "ano": 2026,
+    "nome": "ALYSSON SANTOS BARRETO",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-09",
+    "fim": "2026-11-13",
+    "destino": "Montes Claros/MG",
+    "valor_diaria": 1871.6,
+    "valor_passagem": 5157.9,
+    "urgencia": "NÃO"
+  },
+  {
+    "ano": 2026,
     "nome": "DANILLO SIQUEIRA RAMOS",
     "cargo": "ASSISTENTE EM ADMINISTRAçãO",
     "inicio": "2026-07-03",
@@ -47485,6 +47507,28 @@
     "valor_diaria": 113.32,
     "valor_passagem": 0,
     "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "JOSE FRANCO DE AZEVEDO",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-09",
+    "fim": "2026-11-13",
+    "destino": "Montes Claros/MG",
+    "valor_diaria": 1871.6,
+    "valor_passagem": 5304.64,
+    "urgencia": "NÃO"
+  },
+  {
+    "ano": 2026,
+    "nome": "DIELLE OLIVEIRA FILOCRE RODRIGUES",
+    "cargo": "ADMINISTRADOR",
+    "inicio": "2026-11-09",
+    "fim": "2026-11-13",
+    "destino": "Montes Claros/MG",
+    "valor_diaria": 1331.6,
+    "valor_passagem": 5298.9,
+    "urgencia": "NÃO"
   },
   {
     "ano": 2026,
@@ -48588,6 +48632,28 @@
   },
   {
     "ano": 2026,
+    "nome": "WELKSON PINHEIRO DO NASCIMENTO",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-10-05",
+    "fim": "2026-10-05",
+    "destino": "Aracaju/SE",
+    "valor_diaria": 135.82,
+    "valor_passagem": 0,
+    "urgencia": "NÃO"
+  },
+  {
+    "ano": 2026,
+    "nome": "WELKSON PINHEIRO DO NASCIMENTO",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-10-19",
+    "fim": "2026-10-19",
+    "destino": "Aracaju/SE",
+    "valor_diaria": 135.82,
+    "valor_passagem": 0,
+    "urgencia": "NÃO"
+  },
+  {
+    "ano": 2026,
     "nome": "MARCOS ANTONIO RODRIGUES FRANCA",
     "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
     "inicio": "2026-09-13",
@@ -48929,6 +48995,17 @@
   },
   {
     "ano": 2026,
+    "nome": "MARIANA EMANUELLE BARRETO DE GOIS",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-05",
+    "fim": "2026-11-05",
+    "destino": "Piranhas/AL",
+    "valor_diaria": 113.32,
+    "valor_passagem": 0,
+    "urgencia": "NÃO"
+  },
+  {
+    "ano": 2026,
     "nome": "TANIA REGINA BARBOSA DE SOUSA",
     "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
     "inicio": "2026-09-23",
@@ -49061,6 +49138,17 @@
   },
   {
     "ano": 2026,
+    "nome": "JOAO PAULO DO NASCIMENTO LISBOA",
+    "cargo": "ENGENHEIRO DE SEGURANCA DO TRABALHO",
+    "inicio": "2026-09-08",
+    "fim": "2026-09-08",
+    "destino": "Nossa Senhora da Glória/SE",
+    "valor_diaria": 113.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
     "nome": "FERNANDA PATRICIA LIMA TORQUATO",
     "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
     "inicio": "2026-10-06",
@@ -49149,6 +49237,17 @@
   },
   {
     "ano": 2026,
+    "nome": "DIELLE OLIVEIRA FILOCRE RODRIGUES",
+    "cargo": "ADMINISTRADOR",
+    "inicio": "2026-10-14",
+    "fim": "2026-10-14",
+    "destino": "Propriá/SE",
+    "valor_diaria": 113.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
     "nome": "REVSON DONATO PINTO",
     "cargo": "ASSISTENTE EM ADMINISTRAçãO",
     "inicio": "2026-10-14",
@@ -49208,6 +49307,17 @@
     "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
     "inicio": "2026-10-14",
     "fim": "2026-10-14",
+    "destino": "Itabaiana/SE",
+    "valor_diaria": 113.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "JOSE APRIGIO CARNEIRO NETO",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-10-21",
+    "fim": "2026-10-21",
     "destino": "Itabaiana/SE",
     "valor_diaria": 113.32,
     "valor_passagem": 0,
@@ -49347,6 +49457,17 @@
   },
   {
     "ano": 2026,
+    "nome": "ADRIANO EZEQUIEL SILVA",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-10-21",
+    "fim": "2026-10-22",
+    "destino": "Maceió/AL",
+    "valor_diaria": 461.64,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
     "nome": "FELIPE MATHEUS DE OLIVEIRA CARVALHO",
     "cargo": "ENGENHEIRO-AREA",
     "inicio": "2026-10-13",
@@ -49386,6 +49507,105 @@
     "fim": "2026-10-27",
     "destino": "Aracaju/SE",
     "valor_diaria": 135.82,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "KAYC ARAUJO TRINDADE",
+    "cargo": "TECNICO DE LABORATORIO AREA",
+    "inicio": "2026-11-03",
+    "fim": "2026-11-03",
+    "destino": "Aracaju/SE",
+    "valor_diaria": 135.82,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "FERNANDO SANDES SOARES",
+    "cargo": "TECNICO DE LABORATORIO AREA",
+    "inicio": "2026-11-12",
+    "fim": "2026-11-12",
+    "destino": "Aracaju/SE",
+    "valor_diaria": 135.82,
+    "valor_passagem": 0,
+    "urgencia": "NÃO"
+  },
+  {
+    "ano": 2026,
+    "nome": "MIRELA CARINE SANTOS ARAUJO",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-10",
+    "fim": "2026-11-12",
+    "destino": "Maceió/AL",
+    "valor_diaria": 787.46,
+    "valor_passagem": 0,
+    "urgencia": "NÃO"
+  },
+  {
+    "ano": 2026,
+    "nome": "CRISTIANE SANTOS PICANCO",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-10",
+    "fim": "2026-11-12",
+    "destino": "Maceió/AL",
+    "valor_diaria": 787.46,
+    "valor_passagem": 0,
+    "urgencia": "NÃO"
+  },
+  {
+    "ano": 2026,
+    "nome": "LUIZ CARLOS GONCALVES",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-10",
+    "fim": "2026-11-11",
+    "destino": "Piranhas/AL",
+    "valor_diaria": 394.14,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "MANOELA FALCON GALLOTTI",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-10-26",
+    "fim": "2026-10-26",
+    "destino": "Nossa Senhora da Glória/SE",
+    "valor_diaria": 173.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "JOSE CARLOS SANTOS CUNHA",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-10",
+    "fim": "2026-11-12",
+    "destino": "Maceió/AL",
+    "valor_diaria": 787.46,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "JOSE APRIGIO CARNEIRO NETO",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-04",
+    "fim": "2026-11-04",
+    "destino": "Itabaiana/SE",
+    "valor_diaria": 113.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "NATHAN MARQUES OLIVEIRA",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-10",
+    "fim": "2026-11-11",
+    "destino": "Piranhas/AL",
+    "valor_diaria": 394.14,
     "valor_passagem": 0,
     "urgencia": "SIM"
   }
