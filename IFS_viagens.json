@@ -46069,6 +46069,17 @@
   },
   {
     "ano": 2026,
+    "nome": "IDER DE SANTANA SANTOS",
+    "cargo": "ELETRICISTA",
+    "inicio": "2026-11-09",
+    "fim": "2026-11-13",
+    "destino": "Montes Claros/MG",
+    "valor_diaria": 1871.6,
+    "valor_passagem": 4849.74,
+    "urgencia": "NÃO"
+  },
+  {
+    "ano": 2026,
     "nome": "ANDERSON RIBEIRO DOS SANTOS",
     "cargo": "ASSISTENTE EM ADMINISTRAçãO",
     "inicio": "2026-06-09",
@@ -46319,6 +46330,28 @@
     "valor_diaria": 113.32,
     "valor_passagem": 0,
     "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "CARLOS MENEZES DE SOUZA JUNIOR",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-09",
+    "fim": "2026-11-13",
+    "destino": "Montes Claros/MG",
+    "valor_diaria": 1871.6,
+    "valor_passagem": 5841.42,
+    "urgencia": "NÃO"
+  },
+  {
+    "ano": 2026,
+    "nome": "CHIRLAINE CRISTINE GONCALVES",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-09",
+    "fim": "2026-11-13",
+    "destino": "Montes Claros/MG",
+    "valor_diaria": 1871.6,
+    "valor_passagem": 5462.25,
+    "urgencia": "NÃO"
   },
   {
     "ano": 2026,
@@ -47532,6 +47565,39 @@
   },
   {
     "ano": 2026,
+    "nome": "ALINE FERREIRA DA SILVA",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-09",
+    "fim": "2026-11-13",
+    "destino": "Montes Claros/MG",
+    "valor_diaria": 1331.6,
+    "valor_passagem": 5644.31,
+    "urgencia": "NÃO"
+  },
+  {
+    "ano": 2026,
+    "nome": "RICARDO MONTEIRO ROCHA",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-09",
+    "fim": "2026-11-13",
+    "destino": "Montes Claros/MG",
+    "valor_diaria": 1871.6,
+    "valor_passagem": 5298.9,
+    "urgencia": "NÃO"
+  },
+  {
+    "ano": 2026,
+    "nome": "LUAM DE OLIVEIRA SANTOS",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-09",
+    "fim": "2026-11-13",
+    "destino": "Montes Claros/MG",
+    "valor_diaria": 1331.6,
+    "valor_passagem": 5298.9,
+    "urgencia": "NÃO"
+  },
+  {
+    "ano": 2026,
     "nome": "MARCIO AVELINO DE MEDEIROS",
     "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
     "inicio": "2026-08-24",
@@ -47539,6 +47605,17 @@
     "destino": "Brasília/DF",
     "valor_diaria": 1736.6,
     "valor_passagem": 0,
+    "urgencia": "NÃO"
+  },
+  {
+    "ano": 2026,
+    "nome": "FREDERICO CHAVES SAMPAIO JUNIOR",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-09",
+    "fim": "2026-11-13",
+    "destino": "Montes Claros/MG",
+    "valor_diaria": 1331.6,
+    "valor_passagem": 5461.34,
     "urgencia": "NÃO"
   },
   {
@@ -47708,6 +47785,17 @@
   },
   {
     "ano": 2026,
+    "nome": "IRINEIA ROSA DO NASCIMENTO",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-09",
+    "fim": "2026-11-13",
+    "destino": "Montes Claros/MG",
+    "valor_diaria": 1871.6,
+    "valor_passagem": 5461.34,
+    "urgencia": "NÃO"
+  },
+  {
+    "ano": 2026,
     "nome": "JUDSON AUGUSTO OLIVEIRA MALTA",
     "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
     "inicio": "2026-07-20",
@@ -47716,6 +47804,28 @@
     "valor_diaria": 1439.1,
     "valor_passagem": 0,
     "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "AFRAM DOMINGOS SILVA DE MENESES",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-09",
+    "fim": "2026-11-13",
+    "destino": "Montes Claros/MG",
+    "valor_diaria": 1871.6,
+    "valor_passagem": 5298.9,
+    "urgencia": "NÃO"
+  },
+  {
+    "ano": 2026,
+    "nome": "ROMULO ALVES DE OLIVEIRA",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-09",
+    "fim": "2026-11-13",
+    "destino": "Montes Claros/MG",
+    "valor_diaria": 1331.6,
+    "valor_passagem": 5298.9,
+    "urgencia": "NÃO"
   },
   {
     "ano": 2026,
@@ -47928,6 +48038,17 @@
   },
   {
     "ano": 2026,
+    "nome": "MARCOS PEREIRA DOS SANTOS",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-09",
+    "fim": "2026-11-13",
+    "destino": "Montes Claros/MG",
+    "valor_diaria": 1871.6,
+    "valor_passagem": 5734.76,
+    "urgencia": "NÃO"
+  },
+  {
+    "ano": 2026,
     "nome": "JOSE SERGIO FILGUEIRAS COSTA",
     "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
     "inicio": "2026-08-24",
@@ -47961,6 +48082,17 @@
   },
   {
     "ano": 2026,
+    "nome": "WELKSON PINHEIRO DO NASCIMENTO",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-09",
+    "fim": "2026-11-13",
+    "destino": "Montes Claros/MG",
+    "valor_diaria": 1331.6,
+    "valor_passagem": 1714.27,
+    "urgencia": "NÃO"
+  },
+  {
+    "ano": 2026,
     "nome": "JOSE OSMAN DOS SANTOS",
     "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
     "inicio": "2026-08-24",
@@ -47969,6 +48101,17 @@
     "valor_diaria": 173.32,
     "valor_passagem": 0,
     "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "CARLOS MARIANO MELO JUNIOR",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-09",
+    "fim": "2026-11-13",
+    "destino": "Montes Claros/MG",
+    "valor_diaria": 1331.6,
+    "valor_passagem": 1714.27,
+    "urgencia": "NÃO"
   },
   {
     "ano": 2026,
@@ -49149,6 +49292,28 @@
   },
   {
     "ano": 2026,
+    "nome": "JAIRTON MENDONCA DE JESUS",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-10-05",
+    "fim": "2026-10-05",
+    "destino": "Aracaju/SE",
+    "valor_diaria": 203.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "OLANIA SANTANA COSTA",
+    "cargo": "",
+    "inicio": "2026-10-16",
+    "fim": "2026-10-16",
+    "destino": "Aracaju/SE",
+    "valor_diaria": 135.82,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
     "nome": "FERNANDA PATRICIA LIMA TORQUATO",
     "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
     "inicio": "2026-10-06",
@@ -49270,6 +49435,17 @@
   },
   {
     "ano": 2026,
+    "nome": "JAIRTON MENDONCA DE JESUS",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-10-13",
+    "fim": "2026-10-13",
+    "destino": "Aracaju/SE",
+    "valor_diaria": 203.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
     "nome": "JESSICA DE ALMEIDA MOREIRA GETAO",
     "cargo": "ASSISTENTE SOCIAL",
     "inicio": "2026-10-09",
@@ -49314,12 +49490,45 @@
   },
   {
     "ano": 2026,
+    "nome": "FRANKLIN MAGALHAES RIBEIRO JUNIOR",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-10-21",
+    "fim": "2026-10-21",
+    "destino": "Itabaiana/SE",
+    "valor_diaria": 113.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
     "nome": "JOSE APRIGIO CARNEIRO NETO",
     "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
     "inicio": "2026-10-21",
     "fim": "2026-10-21",
     "destino": "Itabaiana/SE",
     "valor_diaria": 113.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "JOSE SERGIO FILGUEIRAS COSTA",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-10-13",
+    "fim": "2026-10-14",
+    "destino": "Tobias Barreto/SE",
+    "valor_diaria": 394.14,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "DANILLO SIQUEIRA RAMOS",
+    "cargo": "ASSISTENTE EM ADMINISTRAçãO",
+    "inicio": "2026-10-09",
+    "fim": "2026-10-09",
+    "destino": "Aracaju/SE",
+    "valor_diaria": 135.82,
     "valor_passagem": 0,
     "urgencia": "SIM"
   },
@@ -49413,12 +49622,34 @@
   },
   {
     "ano": 2026,
+    "nome": "JAIRTON MENDONCA DE JESUS",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-10-19",
+    "fim": "2026-10-19",
+    "destino": "Aracaju/SE",
+    "valor_diaria": 203.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
     "nome": "ANDREA LUCIANA DE ARAGAO RIBEIRO",
     "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
     "inicio": "2026-10-21",
     "fim": "2026-10-22",
     "destino": "Maceió/AL",
     "valor_diaria": 461.64,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "THAMIRES DE ALMEIDA",
+    "cargo": "",
+    "inicio": "2026-10-16",
+    "fim": "2026-10-16",
+    "destino": "Aracaju/SE",
+    "valor_diaria": 135.82,
     "valor_passagem": 0,
     "urgencia": "SIM"
   },
@@ -49578,6 +49809,28 @@
   },
   {
     "ano": 2026,
+    "nome": "ALEXANDRE MELO DINIZ",
+    "cargo": "AUDITOR",
+    "inicio": "2026-11-16",
+    "fim": "2026-11-20",
+    "destino": "Foz do Iguaçu/PR",
+    "valor_diaria": 1925.78,
+    "valor_passagem": 4620.67,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "JULIANY CRISTINA DOS SANTOS",
+    "cargo": "TECNICO EM CONTABILIDADE",
+    "inicio": "2026-11-08",
+    "fim": "2026-11-14",
+    "destino": "Fortaleza/CE",
+    "valor_diaria": 2294.1,
+    "valor_passagem": 3339.87,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
     "nome": "JOSE CARLOS SANTOS CUNHA",
     "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
     "inicio": "2026-11-10",
@@ -49600,12 +49853,199 @@
   },
   {
     "ano": 2026,
+    "nome": "JOSE APRIGIO CARNEIRO NETO",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-11",
+    "fim": "2026-11-11",
+    "destino": "Itabaiana/SE",
+    "valor_diaria": 113.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "ELISANGELA MARIA ALVES DE OLIVEIRA ROCHA ANDRADE",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-09",
+    "fim": "2026-11-12",
+    "destino": "Recife/PE",
+    "valor_diaria": 1113.28,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "SILVIO SANTOS SANDES",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-09",
+    "fim": "2026-11-12",
+    "destino": "Recife/PE",
+    "valor_diaria": 1113.28,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "GARDENIA LUCIA CARDOSO DE PAIVA",
+    "cargo": "",
+    "inicio": "2026-11-09",
+    "fim": "2026-11-12",
+    "destino": "Recife/PE",
+    "valor_diaria": 1113.28,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
     "nome": "NATHAN MARQUES OLIVEIRA",
     "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
     "inicio": "2026-11-10",
     "fim": "2026-11-11",
     "destino": "Piranhas/AL",
     "valor_diaria": 394.14,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "FRANKLIN MAGALHAES RIBEIRO JUNIOR",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-11",
+    "fim": "2026-11-11",
+    "destino": "Itabaiana/SE",
+    "valor_diaria": 113.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "FRANKLIN MAGALHAES RIBEIRO JUNIOR",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-18",
+    "fim": "2026-11-18",
+    "destino": "Itabaiana/SE",
+    "valor_diaria": 113.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "LEANDRO TELES SANTANA",
+    "cargo": "ENGENHEIRO-AREA",
+    "inicio": "2026-10-16",
+    "fim": "2026-10-16",
+    "destino": "Estância/SE",
+    "valor_diaria": 113.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "ANTONIO ALMEIDA DOS SANTOS FILHO",
+    "cargo": "TECNICO DE LABORATORIO AREA",
+    "inicio": "2026-11-13",
+    "fim": "2026-11-13",
+    "destino": "Itabaiana/SE",
+    "valor_diaria": 113.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "LEANDRO TELES SANTANA",
+    "cargo": "ENGENHEIRO-AREA",
+    "inicio": "2026-11-17",
+    "fim": "2026-11-17",
+    "destino": "Japaratuba/SE",
+    "valor_diaria": 113.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "LEANDRO TELES SANTANA",
+    "cargo": "ENGENHEIRO-AREA",
+    "inicio": "2026-11-19",
+    "fim": "2026-11-19",
+    "destino": "Japaratuba/SE",
+    "valor_diaria": 113.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "MARCUS ALEXANDRE NORONHA DE BRITO",
+    "cargo": "PROFESSOR ENS BASICO TECN TECNOLOGICO",
+    "inicio": "2026-11-03",
+    "fim": "2026-11-03",
+    "destino": "Japaratuba/SE",
+    "valor_diaria": 173.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "ELAINE CRISTINA DOS SANTOS ARAGAO",
+    "cargo": "",
+    "inicio": "2026-11-13",
+    "fim": "2026-11-13",
+    "destino": "Aracaju/SE",
+    "valor_diaria": 135.82,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "JOSE ADILSON GONCALVES LIMA",
+    "cargo": "MOTORISTA",
+    "inicio": "2026-11-14",
+    "fim": "2026-11-14",
+    "destino": "Capela/SE",
+    "valor_diaria": 167.5,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "LEANDRO TELES SANTANA",
+    "cargo": "ENGENHEIRO-AREA",
+    "inicio": "2026-11-16",
+    "fim": "2026-11-16",
+    "destino": "Estância/SE",
+    "valor_diaria": 113.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "MARCIO REMBRANDT DO NASCIMENTO LIMA",
+    "cargo": "ENGENHEIRO-AREA",
+    "inicio": "2026-11-18",
+    "fim": "2026-11-18",
+    "destino": "Tobias Barreto/SE",
+    "valor_diaria": 113.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "MARCIO REMBRANDT DO NASCIMENTO LIMA",
+    "cargo": "ENGENHEIRO-AREA",
+    "inicio": "2026-11-04",
+    "fim": "2026-11-04",
+    "destino": "Tobias Barreto/SE",
+    "valor_diaria": 113.32,
+    "valor_passagem": 0,
+    "urgencia": "SIM"
+  },
+  {
+    "ano": 2026,
+    "nome": "MARCIO REMBRANDT DO NASCIMENTO LIMA",
+    "cargo": "ENGENHEIRO-AREA",
+    "inicio": "2026-11-11",
+    "fim": "2026-11-11",
+    "destino": "Tobias Barreto/SE",
+    "valor_diaria": 113.32,
     "valor_passagem": 0,
     "urgencia": "SIM"
   }
